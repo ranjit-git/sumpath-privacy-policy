@@ -1,78 +1,130 @@
 # Privacy Policy
 
-**Effective Date:** October 6, 2026
+**Effective Date:** October 12, 2026
 
-This Privacy Policy describes how we ("the Developer", "we", "us", or "our") collect, use, and share information in connection with your use of our mobile application **SumPath: Math Puzzle Game** (the "App").
+This Privacy Policy describes how we ("the Developer", "we", "us", or "our") collect, use, and handle information in connection with your use of our mobile application **SumPath: Math Puzzle Game** (the "App").
 
-We are committed to protecting your privacy and ensuring you have a positive experience on our App. By downloading, accessing, or using the App, you agree to the terms of this Privacy Policy.
-
----
-
-## 1. Information We Collect
-
-SumPath: Math puzzle Game is designed to respect your privacy. **We do not require you to create an account, nor do we ask for or collect personal information such as your name, email address, phone number, or physical address.**
-
-However, to provide, support, and improve the App, we use third-party services that may automatically collect certain information.
-
-### A. Automatically Collected Information
-When you use the App, third-party services integrated into the App may collect certain information automatically, including:
-*   **Device Information:** Device model, operating system version, unique device identifiers (such as Android Advertising ID), and mobile network information.
-*   **Usage Data:** Information about how you interact with the App, such as time spent in the App, screens visited, levels completed, and in-game economy interactions (e.g., earning or spending hints).
-*   **Diagnostic Data:** Crash logs, performance data, and other technical information if the App encounters an error.
-
-### B. Local Data Storage
-Your game progress (such as highest level unlocked, collected gems, and hints) is saved locally on your device's internal storage. We do not upload, sync, or store your game save data on our servers. If you uninstall the App or clear its data, this local progress will be deleted.
+We are committed to respecting your privacy and protecting your personal data. By downloading, installing, or playing the App, you agree to the collection and use of information in accordance with this Privacy Policy.
 
 ---
 
-## 2. Third-Party Services
+## 1. Summary & Core Privacy Principles
 
-The App uses third-party services that may collect information used to identify you. These services have their own Privacy Policies.
-
-*   **Google Analytics for Firebase:** Used to understand how users interact with the App (funnel analysis, level completion rates) so we can improve game design and difficulty. [Firebase Privacy Policy](https://firebase.google.com/policies/analytics)
-*   **Firebase Crashlytics:** Used to identify and fix bugs and crashes in the App. [Crashlytics Privacy Policy](https://firebase.google.com/support/privacy)
-*   **Google AdMob:** Used to serve advertisements within the App. AdMob may use device identifiers and cookies to serve personalized ads based on your interests. [Google Privacy Policy](https://policies.google.com/privacy)
-*   **Google Play Billing:** If you choose to make in-app purchases (e.g., buying hints or removing ads), the transaction is securely processed by Google Play. We do not collect, process, or store your credit card or financial information.
+* **No Account Required:** You do not need to register, log in, or provide any personal details (such as your name, email, or phone number) to play SumPath.
+* **No Sensitive Data Collected:** We do not collect, access, or store contacts, microphone audio, camera feeds, files, or precise GPS location.
+* **Local Game Saves:** Your game progress, level stars, streak, hints, and gems are stored locally on your device via `SharedPreferences`. We do not host your personal save file on external servers.
+* **Encrypted Data in Transit:** All telemetry and network communication with our third-party service providers (Google Firebase and Google AdMob) is encrypted using industry-standard TLS/HTTPS protocols.
 
 ---
 
-## 3. GDPR, CCPA, and User Consent
+## 2. Information We and Our Third-Party Partners Collect
 
-We strictly adhere to global privacy regulations, including the General Data Protection Regulation (GDPR) in the European Economic Area (EEA) and the UK, and the California Consumer Privacy Act (CCPA).
+While we do not collect personally identifiable information directly, the App integrates certified third-party SDKs that collect diagnostic, analytical, and advertising identifiers:
 
-*   **User Messaging Platform (UMP):** When you first launch the App in a regulated region (such as the EEA/UK), you will be presented with a consent form regarding the collection of data for personalized advertising. 
-*   **Revoking Consent:** You have the right to change your mind at any time. You can view or revoke your advertising consent preferences at any time by navigating to the **Settings** menu within the App and tapping the **Privacy Options** button.
+### A. Device & Technical Identifiers
+* **Google Advertising ID (AD_ID):** Used by Google AdMob and Firebase for ad attribution, ad fraud prevention, and analytics measurement.
+* **Hardware & OS Details:** Device model, screen resolution, operating system version, system language/locale, and mobile carrier/network state (`ACCESS_NETWORK_STATE`).
 
----
+### B. Usage & Gameplay Analytics (Firebase Analytics)
+To balance game difficulty, identify drop-off rates, and refine the player experience, we track non-personally identifiable game events, including:
+* **Progression Events:** `level_start` and `level_complete` (with level ID numbers).
+* **Virtual Economy Events:** `earn_virtual_currency` and `spend_virtual_currency` (tracking when gems or hints are earned or spent).
+* **User Properties:** Anonymous flags such as `is_premium_user` (whether ads are disabled) and `highest_level_unlocked`.
+* **Screen Transitions:** Automatic screen tracking (`screen_view`) to identify navigation patterns through the Home, Level Map, Gameplay, Shop, and Settings screens.
 
-## 4. Children’s Privacy (COPPA Compliance)
+### C. Crash & Performance Diagnostics (Firebase Crashlytics)
+If the App crashes or encounters an unexpected exception, technical diagnostics are automatically recorded to help us deploy bug fixes:
+* Stack traces and crash timestamps.
+* Device state at the time of the error (e.g., orientation, free storage, memory usage).
 
-We do not knowingly collect personally identifiable information from children under the age of 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to take the necessary actions.
-
-The advertising served within the App adheres to Google Play's Families Policy and COPPA regulations, ensuring that ads are age-appropriate.
-
----
-
-## 5. Security
-
-We value your trust in using our App. We use commercially acceptable means of protecting any diagnostic or analytical data transmitted to our third-party partners. However, please remember that no method of transmission over the internet or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
-
----
-
-## 6. Links to Other Sites
-
-This Service may contain links to other sites (such as links provided within advertisements). If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+### D. In-App Purchases & Financial Information (Google Play Billing)
+* SumPath offers optional in-app purchases (such as gem bundles and a "Remove Ads" upgrade).
+* All transactions are processed solely by the **Google Play Store (Google Play Billing)**. 
+* **We never receive, process, or store your credit card, bank details, or billing address.** Google provides us only with an anonymous purchase token to validate and unlock your digital items.
 
 ---
 
-## 7. Changes to This Privacy Policy
+## 3. Third-Party Service Providers
 
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted.
+Our third-party partners collect and process data in accordance with their respective privacy policies. You can review their privacy documentation below:
+
+* **Google Mobile Ads (AdMob):** Serves banner, interstitial, and rewarded video ads.  
+  [Google Privacy & Terms](https://policies.google.com/privacy) | [AdMob Privacy Details](https://support.google.com/admob/answer/6128543)
+* **Google Analytics for Firebase:** Provides aggregated gameplay and user journey analytics.  
+  [Firebase Privacy Policy](https://firebase.google.com/support/privacy)
+* **Firebase Crashlytics:** Collects stability and crash diagnostic logs.  
+  [Crashlytics Data Processing](https://firebase.google.com/terms/crashlytics)
+* **Google Play Services / Google Play Billing:** Powers in-app store transactions and Android platform services.  
+  [Google Play Terms of Service](https://play.google.com/about/play-terms/)
 
 ---
 
-## 8. Contact Us
+## 4. Advertising & Monetization
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
+SumPath is supported by advertisements to keep the game accessible to everyone:
+* **Ad Formats:** The App displays Banner ads, Interstitial ads between levels, and user-initiated Rewarded Video ads (which grant optional in-game gems/hints upon completion).
+* **Ad Removal Option:** Users can permanently disable all banner and interstitial advertisements at any time by purchasing the "Remove Ads" upgrade in the in-game Shop.
+* **Personalized vs. Non-Personalized Ads:** Depending on your geographical location and consent choices, ads may be personalized based on your interests or non-personalized (contextual).
 
-**pahan.ranjit.0201@gmail.com**
+---
+
+## 5. GDPR, UK Data Protection, and European User Consent
+
+We strictly comply with the General Data Protection Regulation (GDPR) and UK Data Protection laws:
+* **Consent Gathering (Google UMP SDK):** When users in the European Economic Area (EEA), the UK, or Switzerland open the App, Google's certified User Messaging Platform (UMP) presents a consent dialog before any ad tracking occurs.
+* **User Choice:** Users can choose to consent to, reject, or customize advertising partners and cookies.
+* **Revoking or Modifying Consent at Any Time:** You maintain the legal right to change your consent decision at any time. Inside SumPath, navigate to **Settings** and tap the **Privacy Options** button to re-open the official Google consent management form.
+
+---
+
+## 6. US State Privacy Rights (CCPA / CPRA)
+
+For residents of California and other US states with applicable privacy legislation:
+* We do not sell your personal information for monetary compensation.
+* To the extent that sharing advertising identifiers (such as Android AD_ID) with third-party advertising networks may be defined as "sharing" or "targeted advertising," you can exercise your right to opt out through your Android device settings (**Settings > Google > Ads > Delete advertising ID** or **Opt out of Ads Personalization**).
+
+---
+
+## 7. Children’s Privacy (COPPA & Google Play Families Policy)
+
+SumPath is an educational math and puzzle game suitable for general audiences of all ages, including families and children:
+* **No Personal Data Collection from Children:** We do not knowingly collect, store, or solicit personally identifiable information from children under the age of 13 (or under 16 in applicable jurisdictions).
+* **Appropriate Advertising:** In accordance with Google Play's Families Policy and the Children’s Online Privacy Protection Act (COPPA), any advertising delivered to child audiences is strictly non-personalized and filtered through Google AdMob's family-safe content ratings.
+* If you are a parent or legal guardian and believe that your child has provided us with personal information, please contact us immediately at **pahan.ranjit.0201@gmail.com**, and we will promptly delete any such data.
+
+---
+
+## 8. Data Retention and Deletion
+
+* **Local Game Data:** You have complete control over your local save data. You can delete all game progress, scores, hints, and local settings at any time by clearing the App's storage in your device settings (`Settings > Apps > SumPath > Storage > Clear Data`) or by uninstalling the App.
+* **Aggregated Diagnostics:** Analytics and crash telemetry retained by Firebase are pseudonymized, aggregated, and automatically purged according to Firebase’s standard retention schedules (typically 14 months for analytics).
+
+---
+
+## 9. Security
+
+We take the security of your data seriously. While no mobile transmission or electronic storage method can guarantee 100% security, the App and its third-party SDK partners employ industry-standard encryption (HTTPS/TLS) and administrative safeguards to prevent unauthorized access, alteration, or disclosure.
+
+---
+
+## 10. External Links
+
+The App may contain links to third-party websites or services (for example, clicking on an advertisement, opening our hosted Privacy Policy link, or viewing our store page via the in-app review dialog). We do not operate or control these third-party websites and are not responsible for their content or privacy practices. We strongly recommend reviewing the privacy policies of any external websites you visit.
+
+---
+
+## 11. Changes to This Privacy Policy
+
+We may update our Privacy Policy periodically to reflect changes in our legal obligations, features, or third-party service policies. We will notify users of any updates by revising the **Effective Date** at the top of this policy and publishing the revised version at:
+[https://ranjit-git.github.io/sumpath-privacy-policy/](https://ranjit-git.github.io/sumpath-privacy-policy/)
+
+Your continued use of the App following the posting of an updated Privacy Policy constitutes acceptance of those changes.
+
+---
+
+## 12. Contact Us
+
+If you have any questions, feedback, or concerns regarding this Privacy Policy or our data practices, please contact us at:
+
+* **Developer Email:** [pahan.ranjit.0201@gmail.com](mailto:pahan.ranjit.0201@gmail.com)
+* **Application:** SumPath: Math Puzzle Game
