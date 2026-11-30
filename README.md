@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** November 14, 2026
+**Effective Date:** November 29, 2026
 
 This Privacy Policy describes how we ("the Developer", "we", "us", or "our") collect, use, and handle information in connection with your use of our mobile application **SumPath: Math Puzzle Game** (the "App") across Android and iOS devices.
 
@@ -23,7 +23,7 @@ We are committed to respecting your privacy and protecting your personal data. B
 While we do not collect personally identifiable information directly, the App integrates certified third-party SDKs that collect diagnostic, analytical, configuration, and advertising identifiers:
 
 ### A. Device & Technical Identifiers
-* **Advertising Identifiers:** Google Advertising ID (`AD_ID` on Android) and Apple Identifier for Advertisers (`IDFA` on iOS, where permitted) used by Google AdMob and Firebase for ad attribution, ad fraud prevention, and analytics measurement.
+* **Advertising & Attribution Identifiers:** Google Advertising ID (`AD_ID` on Android) used by Google AdMob and Firebase for ad attribution, ad fraud prevention, and analytics measurement. On iOS, SumPath does not request App Tracking Transparency (ATT) tracking (`NSPrivacyTracking` is `false` in `PrivacyInfo.xcprivacy`) and relies on Apple's privacy-preserving `SKAdNetwork` for ad attribution rather than collecting IDFA.
 * **Hardware & OS Details:** Device model, screen resolution, operating system version, system language/locale, and network connectivity state.
 
 ### B. Usage & Gameplay Analytics (Firebase Analytics)
@@ -100,16 +100,15 @@ For residents of California and other US states with applicable privacy legislat
 * We do not sell your personal information for monetary compensation.
 * To the extent that sharing advertising identifiers with third-party advertising networks may be defined as "sharing" or "targeted advertising," you can exercise your opt-out rights:
   * **On Android:** Go to **Settings > Google > Ads > Delete advertising ID** or **Opt out of Ads Personalization**.
-  * **On iOS:** Go to **Settings > Privacy & Security > Tracking** and toggle off permission for SumPath.
+  * **On iOS:** SumPath does not enable cross-app IDFA tracking (`NSPrivacyTracking` is `false`). You can also manage Apple ad personalization under **Settings > Privacy & Security > Apple Advertising**.
 
 ---
 
-## 8. Children’s Privacy (COPPA & App Store Family Guidelines)
+## 8. Children’s Privacy (COPPA & Age Requirements)
 
-SumPath is an educational math and puzzle game suitable for general audiences of all ages, including families and children:
-* **No Personal Data Collection from Children:** We do not knowingly collect, store, or solicit personally identifiable information from children under the age of 13 (or under 16 in applicable jurisdictions).
-* **Appropriate Advertising:** In accordance with Google Play's Families Policy, Apple's Kids & Family Guidelines, and the Children’s Online Privacy Protection Act (COPPA), any advertising delivered to child audiences is strictly non-personalized and filtered through Google AdMob's family-safe content ratings.
-* If you are a parent or legal guardian and believe that your child has provided us with personal information, please contact us immediately at **pahan.ranjit.0201@gmail.com**, and we will promptly delete any such data.
+SumPath is a general-audience math and logic puzzle game and is **not directed to children under the age of 13** (or the applicable age of digital consent in your jurisdiction, such as 13–16 in the EEA/UK):
+* **No Personal Data Collection from Children:** We do not knowingly collect, store, or solicit personally identifiable information from children under 13 (or the applicable minimum age in your region).
+* **Parental Notice:** If you are a parent or legal guardian and believe that your child has provided us with personal information, please contact us immediately at **pahan.ranjit.0201@gmail.com**, and we will promptly delete any such data.
 
 ---
 
